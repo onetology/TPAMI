@@ -1,4 +1,4 @@
-# VOICEVOX CLI Client
+# unityroom-tweet
 
 [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine)、[VOICEVOX NEMO ENGINE](https://github.com/VOICEVOX/voicevox_nemo_engine)、[COEIROINK](https://coeiroink.com/) (※COEIROINKv2には未対応です)用のコマンドラインツールです。
 
@@ -283,4 +283,4 @@ $ cat text.txt | seqread
 
 # ライセンス
 
-VOICEVOX_CLI_Client is under [MIT license](https://en.wikipedia.org/wiki/MIT_License).
+unityroom-tweet is under [MIT license](https://en.wikipedia.org/wiki/MIT_License).
