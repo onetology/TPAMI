@@ -1,4 +1,4 @@
-# carnival
+# SpeakBot
 
 [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine)、[VOICEVOX NEMO ENGINE](https://github.com/VOICEVOX/voicevox_nemo_engine)、[COEIROINK](https://coeiroink.com/) (※COEIROINKv2には未対応です)用のコマンドラインツールです。
 
